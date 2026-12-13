@@ -1,5 +1,4 @@
 # Online_File_Uploader
-# Online File Uploader
 
 A simple web application that lets users upload files through the browser and store them on a server.
 
